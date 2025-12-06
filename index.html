@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sympoiesis: A Decolonial Immunology</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+      /* Custom font overrides to ensure the textbook aesthetic */
+      .font-serif { font-family: 'Merriweather', serif; }
+      .font-sans { font-family: 'Inter', sans-serif; }
+      
+      body {
+        background-color: #e7e5e4; /* stone-200 */
+      }
+
+      /* PDF / Print Styling */
+      @media print {
+        @page {
+          margin: 2cm;
+          size: A4;
+        }
+        body {
+          background-color: white;
+          color: black;
+        }
+        /* Hide UI elements */
+        aside, button, .print\:hidden {
+          display: none !important;
+        }
+        /* Ensure layout is full width */
+        main {
+          margin-left: 0 !important;
+          width: 100% !important;
+        }
+        /* Reset containers */
+        .max-w-5xl {
+          max-width: none !important;
+        }
+        /* Typography for print */
+        p {
+          font-size: 12pt;
+          line-height: 1.5;
+          color: black !important;
+        }
+        h1 {
+          font-size: 24pt;
+          color: #064e3b !important; /* emerald-900 */
+        }
+        h2 {
+           font-size: 18pt;
+           break-after: avoid;
+        }
+        /* Handle page breaks */
+        .break-after-always {
+          page-break-after: always;
+        }
+        .break-inside-avoid {
+          page-break-inside: avoid;
+        }
+        img {
+          max-width: 100% !important;
+          max-height: 50vh !important; /* Don't take up whole page */
+        }
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://aistudiocdn.com/react@^19.2.1/",
+        "react": "https://aistudiocdn.com/react@^19.2.1",
+        "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0",
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/"
+      }
+    }
+    </script>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="index.tsx"></script>
+</body>
+</html>
